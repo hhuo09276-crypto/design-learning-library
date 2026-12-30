@@ -17,10 +17,11 @@
 
 - `LEARNING_GUIDE.md`：AI 学习与研究流程
 - `DESIGN_PRINCIPLES.md`：通用设计原则与判断标准
-- `design-resources/`：排版、色彩、布局、动效、设计系统等主题
+- `design-resources/`：排版、色彩、布局、动效、设计系统、用户体验、交互设计、3D 网页、性能优化、无障碍设计等主题
 - `open-source-projects/projects.md`：值得研究的开源项目索引
 - `case-studies/`：真实网站与界面案例分析
 - `reviews/`：设计评审清单与复盘
+- `project-standards/`：知识库更新流程、文档模板与信息分层规则
 
 ## 研究原则
 
